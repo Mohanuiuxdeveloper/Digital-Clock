@@ -1,16 +1,7 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Modern Digital Clock</title>
-    <link rel="stylesheet" href="./indexclock.css">
-</head>
-<body>
-    <div class="clock-container">
-        <div id="clock" class="clock"></div>
-        <button id="toggleFormat" class="toggle-button">Switch to 24-Hour Format</button>
-    </div>
-    <script src="./indecclock.js"></script>
-</body>
-</html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="A focused productivity dashboard with world clocks, focus sessions and tasks"><title>FocusDesk · Productivity dashboard</title><link rel="stylesheet" href="indexclock.css"><script src="indecclock.js" defer></script></head>
+<body><main class="shell"><header><div class="mark">FD</div><div><h1>FocusDesk</h1><p>Make time for what matters.</p></div><button id="format" class="outline" type="button">24-hour</button></header>
+<section class="grid"><article class="card time"><p class="eyebrow">LOCAL TIME</p><div id="clock" class="clock">--:--:--</div><p id="date"></p><div class="world" id="world"></div></article>
+<article class="card timer"><p class="eyebrow">FOCUS SESSION</p><h2>One thing at a time.</h2><label for="minutes">Session length</label><select id="minutes"><option value="25">25 min</option><option value="15">15 min</option><option value="45">45 min</option><option value="5">5 min break</option></select><div id="remaining" class="remaining">25:00</div><progress id="progress" max="1500" value="0" aria-label="Session progress"></progress><div class="actions"><button id="start">Start</button><button id="reset" class="outline">Reset</button></div><p id="timerStatus" role="status">Ready when you are.</p></article>
+<article class="card tasks"><p class="eyebrow">TODAY'S PLAN</p><h2>Priorities</h2><form id="taskForm"><label class="sr" for="taskInput">New task</label><input id="taskInput" maxlength="100" placeholder="Add your next task" required><button>Add</button></form><ul id="tasks"></ul><p id="taskProgress" role="status"></p></article>
+<article class="card stats"><p class="eyebrow">PRODUCTIVITY</p><h2>Small wins</h2><div class="metric"><strong id="finished">0</strong><span>Focus sessions completed</span></div><div class="metric"><strong id="done">0</strong><span>Tasks completed</span></div><p>Stored locally on this device.</p></article></section><footer>FocusDesk · A personal productivity project by Mohan Midathana</footer></main></body></html>
